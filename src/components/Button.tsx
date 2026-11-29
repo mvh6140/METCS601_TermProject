@@ -11,6 +11,6 @@ export const Button = (props: ButtonProps) => {
     const navigate = useNavigate();
 
     return (
-        <div className="app-button" onClick={() => navigate(props.navLink)}>{props.text}</div>
+        <button className="app-button" onClick={() => navigate(props.navLink)}>{props.text}</button>
     );
 }

@@ -10,8 +10,15 @@ body {
     color: white;
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: minmax(auto, 12vh) 1fr;
+    grid-template-rows: 1fr auto;
+}
+
+.header-section h1 {
+    justify-self: center;
+    display: flex;
     align-items: center;
+    margin: 0;
+    font-size: 3rem;
 }
 
 .app-section {
@@ -31,4 +38,5 @@ body {
     gap: 8px;
     flex-wrap: nowrap;
     padding: 0px 8px;
+    align-self: end;
 }
