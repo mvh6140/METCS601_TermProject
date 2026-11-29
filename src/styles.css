@@ -1,3 +1,34 @@
 body {
     font-family: 'Segoe UI', sans-serif;
+    margin: 0px;
+}
+
+.header-section {
+    grid-area: 1 / 1 / 1 / 1;
+    height: 14vh;
+    background: linear-gradient(128deg, #4b6cb7 -10%, #21365f 110%);
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(auto, 12vh) 1fr;
+    align-items: center;
+}
+
+.app-section {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 14vh 80vh 6vh;
+}
+
+.footer-section {
+    grid-area: 3 / 1 / 3 / 1;
+    height: 6vh;
+    background-color: rgb(100, 100, 100);
+}
+
+.app-navbar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: nowrap;
+    padding: 0px 8px;
 }

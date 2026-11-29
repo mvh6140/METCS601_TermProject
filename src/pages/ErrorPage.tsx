@@ -1,5 +1,8 @@
 export const ErrorPage = () => {
     return (
-        <h1 style={{'color': 'red'}}>Error Page reached!</h1>
+        <>
+            <h1 style={{'color': 'red'}}>404 Not Found</h1>
+            <a href="/">Go back to home page by clicking this</a>
+        </>
     );
 }

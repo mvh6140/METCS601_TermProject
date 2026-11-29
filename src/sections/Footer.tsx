@@ -1,5 +1,5 @@
 export const Footer = () => {
     return (
-        <div>I'm a footer!</div>
+        <div className="footer-section"></div>
     );
 }
