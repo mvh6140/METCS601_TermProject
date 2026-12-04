@@ -1,5 +1,7 @@
 export const MainPage = () => {
     return (
-        <div>Main Page</div>
+        <div>
+            <div>Main Page</div>
+        </div>
     );
 }

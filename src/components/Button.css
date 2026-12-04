@@ -17,9 +17,14 @@
 }
 
 .app-button:active {
-    background-color: #276ac2;
+    background-color: #2466bd;
 }
 
 .app-button:focus-visible {
     box-shadow: inset 0 0 0 2px white;
+}
+
+.app-button.active-button,
+.app-button.active-button:hover {
+    background-color: #3883e4;
 }

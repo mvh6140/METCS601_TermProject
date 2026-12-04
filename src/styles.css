@@ -6,19 +6,33 @@ body {
 .header-section {
     grid-area: 1 / 1 / 1 / 1;
     height: 14vh;
-    background: linear-gradient(128deg, #4b6cb7 -10%, #21365f 110%);
-    color: white;
+    background: linear-gradient(128deg, #4b6cb7 0%, #4345ad 50%, #21365f 100%);
+    background-size: 200% 100%;
+    animation: header-animation 20s ease-in-out infinite;
     display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr auto;
+    grid-template-rows: 1fr 30px;
+    position: relative;
+}
+
+@keyframes header-animation {
+    0% { background-position: 0% 50%; } 
+    50% { background-position: 100% 50%; } 
+    100% { background-position: 0% 50%; } 
 }
 
 .header-section h1 {
-    justify-self: center;
-    display: flex;
-    align-items: center;
+    color: white;
     margin: 0;
     font-size: 3rem;
+    align-self: center;
+}
+
+.header-section > .title-div {
+    grid-column: 1 / 2;
+    grid-row: 1 / -1;
+    display: flex;
+    justify-content: center;
 }
 
 .app-section {
@@ -31,9 +45,22 @@ body {
     grid-area: 3 / 1 / 3 / 1;
     height: 6vh;
     background-color: rgb(100, 100, 100);
+    display: flex;
+    justify-content: center;
+}
+
+.copyright {
+    color: rgb(220, 220, 220);
+}
+
+.copyright::before {
+    content: "\00A9";
+    margin-right: 4px;
 }
 
 .app-navbar {
+    grid-column: 1 / 2;
+    grid-row: 2 / -1;
     display: flex;
     gap: 8px;
     flex-wrap: nowrap;

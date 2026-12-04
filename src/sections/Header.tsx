@@ -1,16 +1,18 @@
-import { Button } from "../components/Button";
+import { NavButton } from "../components/NavButton";
 import { Navbar } from "./Navbar";
 
 export const Header = () => {
     return (
         <div className="header-section">
-            <h1>CS601 Term Project</h1>
+            <div className="title-div">
+                <h1>CS601 Term Project</h1>
+            </div>
             <Navbar>
-                <Button text="Home" navLink="/"/>
-                <Button text="Resume" navLink="/resume"/>
-                <Button text="Interests" navLink="/interests"/>
-                <Button text="Contact" navLink="/contact"/>
-                <Button text="Biography" navLink="/bio"/>
+                <NavButton label="Home" to="/"/>
+                <NavButton label="Resume" to="/resume"/>
+                <NavButton label="Interests" to="/interests"/>
+                <NavButton label="Contact" to="/contact"/>
+                <NavButton label="Biography" to="/bio"/>
             </Navbar>
         </div>
     );
