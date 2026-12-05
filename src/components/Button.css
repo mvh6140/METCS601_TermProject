@@ -26,5 +26,6 @@
 
 .app-button.active-button,
 .app-button.active-button:hover {
+    transition: background-color 500ms ease;
     background-color: #3883e4;
 }

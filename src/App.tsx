@@ -7,7 +7,9 @@ export const App = () => {
   return (
     <div className="app-section">
       <Header />
-      <Outlet />
+      <div className="main-content">
+        <Outlet />
+      </div>
       <Footer />
     </div>
   );

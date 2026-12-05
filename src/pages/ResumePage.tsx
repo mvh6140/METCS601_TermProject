@@ -1,7 +1,8 @@
 export const ResumePage = () => {
     return (
-        <div>
-            Resume page
-        </div>
+        <iframe 
+            className="pdf-viewer"
+            src="/resume.pdf"
+        />
     );
 }
