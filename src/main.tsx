@@ -7,7 +7,7 @@ import { MainPage } from './pages/MainPage.tsx';
 import { ResumePage } from './pages/ResumePage.tsx';
 import { InterestsPage } from './pages/InterestsPages.tsx';
 import { ContactPage } from './pages/ContactPage.tsx';
-import { BiographyPage } from './pages/BiographyPage.tsx';
+import { PhotosPage } from './pages/PhotosPage.tsx';
 
 const router = createBrowserRouter([
   {
@@ -19,7 +19,7 @@ const router = createBrowserRouter([
       { path: "/resume", element: <ResumePage /> },
       { path: "/interests", element: <InterestsPage /> },
       { path: "/contact", element: <ContactPage /> },
-      { path: "/bio", element: <BiographyPage /> },
+      { path: "/photos", element: <PhotosPage /> },
     ],
   },
 ]);

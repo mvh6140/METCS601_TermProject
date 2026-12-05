@@ -1,0 +1,24 @@
+.photo-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    width: max-content;
+    padding: 14px 14px 44px 14px;
+    margin: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: solid rgba(0, 0, 0, 0.2) 1px;
+
+    rotate: random(-3.5deg, 3.5deg);
+    translate: random(-5px, 5px) random(-10px, 10px);
+    transition: rotate 100ms ease, translate 150ms ease;
+}
+
+.photo-div:hover {
+    rotate: 0deg;
+    translate: 0 -10px;
+}
+
+.photo-div > .photo {
+    width: 15vw;
+}

@@ -77,3 +77,12 @@ body {
     border: none;
     display: block;
 }
+
+.photo-page {
+    padding: 16px 8px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: start;
+    overflow: auto;
+}

@@ -12,7 +12,7 @@ export const Header = () => {
                 <NavButton label="Resume" to="/resume"/>
                 <NavButton label="Interests" to="/interests"/>
                 <NavButton label="Contact" to="/contact"/>
-                <NavButton label="Biography" to="/bio"/>
+                <NavButton label="Photos" to="/photos"/>
             </Navbar>
         </div>
     );
