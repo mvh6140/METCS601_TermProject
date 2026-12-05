@@ -22,7 +22,7 @@ const router = createBrowserRouter([
       { path: "/photos", element: <PhotosPage /> },
     ],
   },
-]);
+], { basename: "/METCS601_TermProject" });
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
