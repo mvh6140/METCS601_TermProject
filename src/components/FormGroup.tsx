@@ -2,12 +2,16 @@ import type { ReactNode } from "react";
 
 interface FormGroup {
     children: ReactNode;
+    className?: string;
 }
 
-export const FormGroup = (props: FormGroup) => {
+export const FormGroup = ({ 
+    children, 
+    className = "form-group-component" 
+}: FormGroup) => {
     return (
-        <div className="form-group-component">
-            {props.children}
+        <div className={className}>
+            {children}
         </div>
     );
 }

@@ -5,22 +5,33 @@ interface InputFormGroupProps {
     id: string;
     label: string;
     value?: string;
+    errorMessage?: string;
+    showError?: boolean
     onChange: ChangeEventHandler<HTMLInputElement, HTMLInputElement>;
 }
 
-export const InputFormGroup = (props: InputFormGroupProps) => {
+export const InputFormGroup = ({
+    id,
+    label,
+    value,
+    errorMessage,
+    showError = false,
+    onChange,
+}: InputFormGroupProps) => {
 
     return (
-        <FormGroup>
-            <label>{props.label}</label>
-            <input 
-                type="text"
-                id={props.id}
-                value={props.value}
-                onChange={props.onChange}
-            >
-            </input>
-            <span></span>
+        <FormGroup className="input-form-group-component">
+            <div>
+                <label>{label}</label>
+                <input 
+                    type="text"
+                    id={id}
+                    value={value}
+                    onChange={onChange}
+                >
+                </input>
+            </div>
+            <span className={(showError) ? "shown" : ""}>{errorMessage}</span>
         </FormGroup>
     );
 }
