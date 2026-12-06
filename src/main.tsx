@@ -8,6 +8,7 @@ import { ResumePage } from './pages/ResumePage.tsx';
 import { InterestsPage } from './pages/InterestsPages.tsx';
 import { ContactPage } from './pages/ContactPage.tsx';
 import { PhotosPage } from './pages/PhotosPage.tsx';
+import { AboutPage } from './pages/AboutPage.tsx';
 
 const router = createBrowserRouter([
   {
@@ -20,6 +21,7 @@ const router = createBrowserRouter([
       { path: "/interests", element: <InterestsPage /> },
       { path: "/contact", element: <ContactPage /> },
       { path: "/photos", element: <PhotosPage /> },
+      { path: "/about", element: <AboutPage /> },
     ],
   },
 ], { basename: "/METCS601_TermProject" });

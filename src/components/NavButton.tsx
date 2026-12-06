@@ -16,6 +16,7 @@ export const NavButton = (props: NavButtonProps) => {
             text={props.label} 
             onClick={() => navigate(props.to)} 
             active={location.pathname === props.to}
+            className="nav-button"
         />
     );
 }

@@ -4,13 +4,27 @@ interface ButtonProps {
     text: string;
     onClick?: () => void;
     active?: boolean;
+    type?: 'button' | 'submit' | 'reset';
+    className?: string;
 };
 
-export const Button = (props: ButtonProps) => {
+export const Button = ({ 
+    text, 
+    onClick, 
+    active = false, 
+    type = 'button', 
+    className = 'app-button',
+}: ButtonProps) => {
 
-    const activeClassname = (props.active ?? false) ? "active-button" : ""
+    const activeClassname = (active) ? "active-button" : ""
 
     return (
-        <button className={`app-button ${activeClassname}`} onClick={props.onClick}>{props.text}</button>
+        <button 
+            className={`${className} ${activeClassname}`} 
+            onClick={onClick} 
+            type={type}
+        >
+            {text}
+        </button>
     );
 }

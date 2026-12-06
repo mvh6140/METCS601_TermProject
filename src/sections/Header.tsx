@@ -11,7 +11,6 @@ export const Header = () => {
                 <NavButton label="Home" to="/"/>
                 <NavButton label="Resume" to="/resume"/>
                 <NavButton label="Interests" to="/interests"/>
-                <NavButton label="Contact" to="/contact"/>
                 <NavButton label="Photos" to="/photos"/>
             </Navbar>
         </div>
