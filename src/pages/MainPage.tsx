@@ -2,7 +2,7 @@ import { Card } from "../components/Card";
 
 export const MainPage = () => {
     return (
-        <div style={{"display":"flex","flexDirection":"column","gap":"32px","alignItems":"center","justifyContent":"space-evenly","height":"100%"}}>
+        <div style={{"display":"flex","flexDirection":"column","gap":"32px","alignItems":"center","justifyContent":"center","height":"100%"}}>
             <Card>
                 <h1 style={{"margin":"0"}}>Welcome to my CS601 Term Project Website!</h1>
             </Card>

@@ -43,6 +43,10 @@ body {
 
 .main-content {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 .footer-section {
@@ -100,6 +104,43 @@ body {
     justify-content: space-around;
     align-items: start;
     overflow: auto;
+}
+
+.interests {
+    margin: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    height: 100%;
+
+    & > .card-component {
+        height: auto;
+
+        & > .card-component:empty {
+            display: none;
+        }
+
+    }
+}
+
+.card-component.interest-card {
+    padding: 4px 6px;
+    border-radius: 4px;
+    user-select: none;
+    transition: background-color 200ms ease, box-shadow 100ms ease;
+
+    &:hover[draggable="true"] {
+        cursor: pointer;
+        background-color: #c8d8f7;
+        box-shadow: 2px 2px 1px rgba(0, 0, 0, 0.35);
+    }
+
+    &.dragging {
+        box-shadow: none;
+        opacity: 0.5;
+        background-color: #b6c9ee;
+        box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.25);
+    }
 }
 
 textarea {

@@ -1,7 +1,9 @@
+import { Card } from "../components/Card";
+
 export const AboutPage = () => {
     return (
-        <div>
-            about page
-        </div>
+        <Card>
+            <h1>About</h1>
+        </Card>
     );
 }
