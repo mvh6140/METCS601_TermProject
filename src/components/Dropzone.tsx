@@ -5,6 +5,7 @@ interface DropzoneProps extends HTMLAttributes<HTMLDivElement> {
     label: string;
 }
 
+// custom Dropzone component
 export const Dropzone = (props: DropzoneProps) => {
     return (
         <div className="dropzone-area" {...props} >

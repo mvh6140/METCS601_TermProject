@@ -4,8 +4,12 @@ import { FormButton } from "../components/FormButton";
 import { InputFormGroup } from "../components/InputFormGroup";
 import { FormGroup } from "../components/FormGroup";
 
+// feedback form design
+// ideally the component would connect with a database/api to actually save responses
+// prints the response to the console
 export const ContactPage = () => {
 
+    // state management
     const [firstName, setFirstName] = useState<string>("");
     const [lastName, setLastName] = useState<string>("");
     const [email, setEmail] = useState<string>("");
@@ -16,6 +20,7 @@ export const ContactPage = () => {
     const [emailErrorMessage, setEmailErrorMessage] = useState<"Required" | "Invalid Email">("Required");
     const [successMessage, setSuccessMessage] = useState<string>("");
 
+    // resets error messages
     function resetError(): void {
         setShowErrorEmail(false);
         setShowErrorLastName(false);
@@ -23,6 +28,7 @@ export const ContactPage = () => {
         setEmailErrorMessage("Required");
     }
 
+    // validates form inputs
     function validateForm(): boolean {
 
         let success: boolean = true;

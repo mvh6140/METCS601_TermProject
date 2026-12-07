@@ -4,6 +4,7 @@ interface PhotoProps {
     src: string;
 }
 
+// photo card component
 export const Photo = (props: PhotoProps) => {
     return (
         <div className="photo-div">

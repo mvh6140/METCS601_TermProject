@@ -10,6 +10,7 @@ import { ContactPage } from './pages/ContactPage.tsx';
 import { PhotosPage } from './pages/PhotosPage.tsx';
 import { AboutPage } from './pages/AboutPage.tsx';
 
+// defines paths for the browser
 const router = createBrowserRouter([
   {
     path: "/",
@@ -24,8 +25,9 @@ const router = createBrowserRouter([
       { path: "/about", element: <AboutPage /> },
     ],
   },
-], { basename: "/METCS601_TermProject" });
+], { basename: "/METCS601_TermProject" }); // adds the basename to allow functionality with github pages
 
+// renders the router as the root element in the DOM
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RouterProvider router={router} />

@@ -9,6 +9,7 @@ interface FormProps {
     title?: string;
 }
 
+// custom form component that uses form groups for children
 export const Form = (props: FormProps) => {
     return (
         <Card>

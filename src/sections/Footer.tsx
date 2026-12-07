@@ -1,3 +1,8 @@
+/**
+ * Contains copyright information and some links to About and Contact pages
+ * 
+ * @returns Footer element
+ */
 export const Footer = () => {
     return (
         <div className="footer-section">

@@ -1,3 +1,4 @@
+// this page is shown if the user goes to an unknown route
 export const ErrorPage = () => {
     return (
         <>

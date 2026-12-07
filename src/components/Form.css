@@ -3,6 +3,7 @@
     flex-direction: column;
     gap: 16px;
 
+    /* align the title better */
     & > h2 {
         margin: -16px 0 4px;
         text-align: center;
@@ -18,11 +19,13 @@
         display: flex;
         justify-content: space-between;
 
+        /* give some space between the label and input */
         & > label {
             margin-right: 8px;
         }
     }
 
+    /* error message that shows up with className 'shown' */
     & > span {
         display: none;
         align-self: center;

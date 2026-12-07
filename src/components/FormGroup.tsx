@@ -5,6 +5,7 @@ interface FormGroup {
     className?: string;
 }
 
+// Component to group together items in a form component
 export const FormGroup = ({ 
     children, 
     className = "form-group-component" 

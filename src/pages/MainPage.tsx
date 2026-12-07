@@ -1,5 +1,6 @@
 import { Card } from "../components/Card";
 
+// Home page. Displays a welcome message and some suggestions
 export const MainPage = () => {
     return (
         <div style={{"display":"flex","flexDirection":"column","gap":"32px","alignItems":"center","justifyContent":"center","height":"100%"}}>

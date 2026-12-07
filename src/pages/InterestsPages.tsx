@@ -2,8 +2,11 @@ import type { ReactElement } from "react";
 import { Card } from "../components/Card";
 import { Dropzone } from "../components/Dropzone";
 
+// Shows my interests and provides an interactive page for the user
+// ideally, this component would connect with a database where users could save their interests and share their thoughts
 export const InterestsPage = () => {
 
+    // list of my interests
     const interests: string[] = [
         "Gaming", 
         "Programming",
@@ -15,6 +18,7 @@ export const InterestsPage = () => {
         "Bartending",
     ];
 
+    // create the cards with each interest from the list above
     function getInterestCards(): ReactElement[] {
         return interests.map(i => <Card 
                 draggable 
@@ -34,6 +38,7 @@ export const InterestsPage = () => {
         );
     }
 
+    // create the dropzones at the same time to reduce copy/pasted code
     function getDropzones(names: string[]): ReactElement[] {
         return names.map(s => (
             <Dropzone 
@@ -58,6 +63,7 @@ export const InterestsPage = () => {
         ));
     }
 
+    // dropzones
     const dropzones = getDropzones(["Interested", "Not Interested"]);
 
     return (

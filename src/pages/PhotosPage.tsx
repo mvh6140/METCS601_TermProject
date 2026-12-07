@@ -10,6 +10,7 @@ import cats2 from '../assets/photos/cats2.jpeg';
 import cats3 from '../assets/photos/cats3.jpeg';
 import { Photo } from "../components/Photo";
 
+// displays the photos from the assets directory
 export const PhotosPage = () => {
     return (
         <div className="photo-page">

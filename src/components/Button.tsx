@@ -8,6 +8,7 @@ interface ButtonProps {
     className?: string;
 };
 
+// custom button component that can be easily extended to another component
 export const Button = ({ 
     text, 
     onClick, 

@@ -1,5 +1,6 @@
 import { Card } from "../components/Card";
 
+// Lists information about the project
 export const AboutPage = () => {
     return (
         <Card className="card-component about-card">

@@ -10,6 +10,7 @@ interface InputFormGroupProps {
     onChange: ChangeEventHandler<HTMLInputElement, HTMLInputElement>;
 }
 
+// form component for text input
 export const InputFormGroup = ({
     id,
     label,

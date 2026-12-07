@@ -6,8 +6,10 @@ interface NavButtonProps {
     label: string;
 }
 
+// custom Button that uses the Button component and adds a navlink layer
 export const NavButton = (props: NavButtonProps) => {
 
+    // methods to use in the component
     const navigate = useNavigate();
     const location = useLocation();
 
