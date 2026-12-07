@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 /**
  * Contains copyright information and some links to About and Contact pages
  * 
@@ -8,9 +10,9 @@ export const Footer = () => {
         <div className="footer-section">
             <p className="copyright">2026 Matthew Headley</p>
             <div className="nav-links">
-                <a href="/METCS601_TermProject/about">About</a>
+                <Link to="/about">About</Link>
                 <p>|</p>
-                <a href="/METCS601_TermProject/contact">Contact</a>
+                <Link to="/contact">Contact</Link>
             </div>
         </div>
     );
