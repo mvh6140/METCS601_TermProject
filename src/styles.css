@@ -143,6 +143,17 @@ body {
     }
 }
 
+.card-component.about-card {
+
+    align-items: flex-start;
+    flex-wrap: wrap;
+    max-width: 50vw;
+
+    & * {
+        margin: 4px;
+    }
+}
+
 textarea {
     resize: none;
 }
