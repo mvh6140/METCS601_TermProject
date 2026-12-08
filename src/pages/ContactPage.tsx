@@ -37,19 +37,21 @@ export const ContactPage = () => {
         if (firstName.trim().length == 0) {
             setShowErrorFirstName(true);
             success = false;
+        } else {
+            // first name is ok
+            setShowErrorFirstName(false);
         }
 
-        // first name is ok
-        setShowErrorFirstName(false);
 
         // if last name is empty
         if (lastName.trim().length == 0) {
             setShowErrorLastName(true);
             success = false;
+        } else {
+            // last name is ok
+            setShowErrorLastName(false);
         }
 
-        // last name is ok
-        setShowErrorLastName(false);
         
         // validate email regex
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
